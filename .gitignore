@@ -45,4 +45,5 @@ wheels/
 .installed.cfg
 *.egg
 
+.idea/
 # Virtual
