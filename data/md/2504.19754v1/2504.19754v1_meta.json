@@ -1,0 +1,1129 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Reconstructing Context",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          224.12109375,
+          114.60015869140625
+        ],
+        [
+          390.0004577636719,
+          114.60015869140625
+        ],
+        [
+          390.0004577636719,
+          128.94635009765625
+        ],
+        [
+          222.92578125,
+          128.94635009765625
+        ]
+      ]
+    },
+    {
+      "title": "Evaluating Advanced Chunking Strategies for\nRetrieval-Augmented Generation",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          172.423828125,
+          133.8046875
+        ],
+        [
+          441.966796875,
+          133.8046875
+        ],
+        [
+          441.8326416015625,
+          160.8426513671875
+        ],
+        [
+          171.228515625,
+          160.8426513671875
+        ]
+      ]
+    },
+    {
+      "title": "1 Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          134.47265625,
+          512.40234375
+        ],
+        [
+          228.84054565429688,
+          512.40234375
+        ],
+        [
+          228.84054565429688,
+          524.9584655761719
+        ],
+        [
+          134.47265625,
+          524.9584655761719
+        ]
+      ]
+    },
+    {
+      "title": "2 Related Work",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          134.76498413085938,
+          565.76953125
+        ],
+        [
+          236.6950225830078,
+          565.76953125
+        ],
+        [
+          236.6950225830078,
+          578.1816253662109
+        ],
+        [
+          134.76498413085938,
+          578.1816253662109
+        ]
+      ]
+    },
+    {
+      "title": "3 Methodology",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          134.173828125,
+          411.2174987792969
+        ],
+        [
+          232.02061462402344,
+          409.921875
+        ],
+        [
+          232.02061462402344,
+          423.1726989746094
+        ],
+        [
+          134.173828125,
+          423.84375
+        ]
+      ]
+    },
+    {
+      "title": "3.1 RQ#1: Early or Late Chunking?",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          134.173828125,
+          581.8857421875
+        ],
+        [
+          324.7020568847656,
+          581.23828125
+        ],
+        [
+          324.7020568847656,
+          591.8483428955078
+        ],
+        [
+          134.173828125,
+          591.8483428955078
+        ]
+      ]
+    },
+    {
+      "title": "4 J. Singh and C. Merola",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          134.76499938964844,
+          92.9146728515625
+        ],
+        [
+          261.7919616699219,
+          91.65234375
+        ],
+        [
+          261.7919616699219,
+          101.88104248046875
+        ],
+        [
+          134.76499938964844,
+          101.88104248046875
+        ]
+      ]
+    },
+    {
+      "title": "3.2 RQ#2: Early or Contextual Chunking?",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          134.173828125,
+          430.7598571777344
+        ],
+        [
+          357.867431640625,
+          430.03125
+        ],
+        [
+          357.867431640625,
+          440.72247314453125
+        ],
+        [
+          132.978515625,
+          440.859375
+        ]
+      ]
+    },
+    {
+      "title": "4 Experimental Setup",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          134.173828125,
+          116.46649169921875
+        ],
+        [
+          272.1542053222656,
+          116.46649169921875
+        ],
+        [
+          272.1542053222656,
+          128.42169189453125
+        ],
+        [
+          132.978515625,
+          128.42169189453125
+        ]
+      ]
+    },
+    {
+      "title": "4.1 Embedding generation",
+      "heading_level": null,
+      "page_id": 7,
+      "polygon": [
+        [
+          134.76498413085938,
+          216.2467041015625
+        ],
+        [
+          273.8428955078125,
+          215.7890625
+        ],
+        [
+          273.8428955078125,
+          226.20928955078125
+        ],
+        [
+          134.76498413085938,
+          226.6171875
+        ]
+      ]
+    },
+    {
+      "title": "4.2 Retrieval Evaluation",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          134.47265625,
+          118.02178955078125
+        ],
+        [
+          263.501708984375,
+          116.7890625
+        ],
+        [
+          263.501708984375,
+          127.984375
+        ],
+        [
+          133.27734375,
+          127.984375
+        ]
+      ]
+    },
+    {
+      "title": "4.3 Generation evaluation",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          134.173828125,
+          118.02178955078125
+        ],
+        [
+          271.4917297363281,
+          116.7890625
+        ],
+        [
+          271.4917297363281,
+          127.984375
+        ],
+        [
+          134.173828125,
+          127.984375
+        ]
+      ]
+    },
+    {
+      "title": "5 Results and Analysis",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          134.76499938964844,
+          232.8155517578125
+        ],
+        [
+          277.7850646972656,
+          231.64453125
+        ],
+        [
+          277.7850646972656,
+          244.770751953125
+        ],
+        [
+          134.76499938964844,
+          244.79296875
+        ]
+      ]
+    },
+    {
+      "title": "5.1 Traditional Retrieval Versus ContextualRankFusion Retrieval",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          134.76499938964844,
+          254.07421875
+        ],
+        [
+          469.7674255371094,
+          252.52734375
+        ],
+        [
+          469.7674255371094,
+          264.6494140625
+        ],
+        [
+          133.875,
+          264.6494140625
+        ]
+      ]
+    },
+    {
+      "title": "5.2 Traditional Retrieval Versus Latechunking Retrieval",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          133.875,
+          404.90771484375
+        ],
+        [
+          422.50482177734375,
+          404.12109375
+        ],
+        [
+          422.50482177734375,
+          414.8703308105469
+        ],
+        [
+          133.875,
+          414.8703308105469
+        ]
+      ]
+    },
+    {
+      "title": "5.3 Latechunking Versus ContextualRankFusion Retrieval",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          133.875,
+          602.9496154785156
+        ],
+        [
+          432.08880615234375,
+          601.734375
+        ],
+        [
+          432.08880615234375,
+          612.9122161865234
+        ],
+        [
+          133.875,
+          612.9122161865234
+        ]
+      ]
+    },
+    {
+      "title": "5.4 Dynamic segmenting models",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          134.76498413085938,
+          465.7686767578125
+        ],
+        [
+          303.9100341796875,
+          464.44921875
+        ],
+        [
+          303.9100341796875,
+          475.7312927246094
+        ],
+        [
+          134.76498413085938,
+          475.7312927246094
+        ]
+      ]
+    },
+    {
+      "title": "6 Conclusion",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          133.875,
+          619.6883392333984
+        ],
+        [
+          219.1806640625,
+          619.6883392333984
+        ],
+        [
+          219.1806640625,
+          631.6435394287109
+        ],
+        [
+          133.875,
+          631.6435394287109
+        ]
+      ]
+    },
+    {
+      "title": "Preprint Acknowledgment",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          134.173828125,
+          618.615478515625
+        ],
+        [
+          288.70013427734375,
+          617.58984375
+        ],
+        [
+          288.70013427734375,
+          630.5706787109375
+        ],
+        [
+          134.173828125,
+          630.5706787109375
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 13,
+      "polygon": [
+        [
+          134.173828125,
+          116.46649169921875
+        ],
+        [
+          197.6254425048828,
+          115.62890625
+        ],
+        [
+          197.6254425048828,
+          128.42169189453125
+        ],
+        [
+          132.978515625,
+          128.42169189453125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          103
+        ],
+        [
+          "Line",
+          47
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          104
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Footnote",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          135
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "ListItem",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          87
+        ],
+        [
+          "Line",
+          39
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Reference",
+          4
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          108
+        ],
+        [
+          "Line",
+          51
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          76
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          156
+        ],
+        [
+          "Line",
+          47
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          151
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "TableCell",
+          30
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          114
+        ],
+        [
+          "Line",
+          43
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          118
+        ],
+        [
+          "Line",
+          41
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "PageHeader",
+          2
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          453
+        ],
+        [
+          "TableCell",
+          222
+        ],
+        [
+          "Line",
+          52
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          489
+        ],
+        [
+          "TableCell",
+          229
+        ],
+        [
+          "Line",
+          47
+        ],
+        [
+          "Table",
+          3
+        ],
+        [
+          "Caption",
+          3
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "TableGroup",
+          3
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          10
+        ],
+        [
+          "Line",
+          4
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Text",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          105
+        ],
+        [
+          "Line",
+          49
+        ],
+        [
+          "ListItem",
+          9
+        ],
+        [
+          "Reference",
+          9
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 14,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          105
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "ListItem",
+          11
+        ],
+        [
+          "Reference",
+          11
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/2504.19754v1"
+}

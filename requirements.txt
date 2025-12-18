@@ -1,0 +1,1 @@
+llama-index-readers-pdf-marker==0.4.0
