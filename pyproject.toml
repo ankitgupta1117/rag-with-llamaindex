@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-with-llamaindex"
+version = "0.1.0"
+description = "RAG implementation with LlamaIndex"
+readme = "README.md"
+requires-python = "==3.12"
+dependencies = [
+
+    "llama-index>=0.14.8",
+    "llama-index-embeddings-ollama>=0.8.4",
+    "llama-index-embeddings-openai>=0.5.1",
+    "llama-index-llms-ollama>=0.9.0",
+    "pydantic>=2.12.4",
+    "tiktoken>=0.12.0",
+    "transformers>=4.57.1",
+    "marker-pdf>=1.10.1",
+    "torch>=2.9.1",
+    "torchaudio>=2.9.1",
+    "torchvision>=0.24.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pdf_chat*"]
